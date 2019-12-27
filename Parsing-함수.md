@@ -3,8 +3,8 @@
 ## function parsing()
 
 - parameter: void
-- returns: 붙여넣기된 table로부터 파싱된 데이터.
-- explains: **Array**. 파싱된 강의(연도, 학기, 학수코드, 이름, 이수구분, 학점, 평점, 재수강코드(첫수강이면 null), 삭제구분, 연도-학기)
+- returns:  **Array**.parsedData
+- explains: 붙여넣기된 table로부터 파싱된 강의(연도, 학기, 학수코드, 이름, 이수구분, 학점, 평점, 재수강코드(첫수강이면 null), 삭제구분, 연도-학기)
 - e.g.
 ```
   {
@@ -23,7 +23,7 @@
 
 ## function processingAll(parsedData)
 - parameter: parsedData
-- returns: processedData
+- returns:  **Array**.processedData
 - explains: 학기로 나뉜 평균학점(전체, 전공, 교양), 이수학점(전체, 전공, 교양) 
 - e.g.
 ```
@@ -40,7 +40,7 @@
 
 ## function summarizeAll(parsedData)
 - parameter: parsedData
-- returns: processedData
+- returns:  **Array**.processedData
 - explains: 전체학기로 계산한 학점평균(전체, 전공, 교양)
 - e.g.
 ```
