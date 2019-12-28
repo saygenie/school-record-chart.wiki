@@ -44,5 +44,5 @@
 - explains: 전체학기로 계산한 학점평균(전체, 전공, 교양)
 - e.g.
 ```
-{"avgTotalGpa":"3.08","avgMajorGpa":"2.94","avgGeneralGpa":"3.16"
+{"avgTotalGpa":"3.45","avgMajorGpa":"3.24","avgGeneralGpa":"3.75"
 ```
